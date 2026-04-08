@@ -1,0 +1,217 @@
+/* sm */
+@media (min-width:640px){
+    :root{
+    font-size: 16px;
+}
+.heading {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.person {
+    width: fit-content;
+}
+.xs-hidden{
+    display: flex;
+}
+.sm-hidden{
+    display: none;
+}
+}
+
+/* md */
+@media (min-width:768px){
+     :root {
+        font-size: 16px;
+    }
+    main{
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: 
+        "heading heading"
+        "balance balance"
+        "recent compare"
+        "latest latest"
+        "monthly conc"
+        "overview payment";
+        padding: 2rem;
+    }
+    .md-show{
+        display: revert;
+    }
+    aside .logo i{
+        height: 2.5rem;
+        width: 2.5rem;
+        margin-bottom: 2rem;
+    }
+    aside {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 0.75rem;
+    }
+    aside span,
+    aside h1,
+    aside h2,
+    aside p {
+        display: none;
+    }
+    .logo h1{
+        font-size: 2.25rem;
+    }
+    .special-acc {
+        display: flex;
+        flex-direction: column;
+    }
+    .special-acc span {
+        color: #6a7282;
+        font-size: 0.75rem;
+    }
+    
+    .heading{
+        padding: 1.5rem;
+        backdrop-filter: 8px;
+    }
+    .title i {
+        width: 3.5rem;
+        height: 3.5rem;
+    }
+    .balance{
+        flex-direction: row;
+        align-items: stretch;
+        justify-content: center;
+        
+        
+    }
+    
+    .balance .inner {
+        height: fit-content;
+        flex: 1;
+    }
+    .balance .inner .money{
+        font-size: 1.5rem;
+    }
+    .latest table th, 
+.latest table td{
+    padding: 1rem 0.5rem;
+}
+.recent {
+    padding: 1.5rem;
+}
+}
+/* lg */
+@media (min-width: 1024px){
+    
+     main {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: 
+        "heading heading "
+        "balance balance "
+        "recent compare "
+        "recent compare "
+        "latest latest"
+        " latest latest"
+         "latest latest"
+        " latest latest"
+        "monthly conc"
+        "monthly conc"
+        "overview payment"
+        "overview payment"
+        "overview payment"
+        "overview payment"
+        "overview payment"
+    ;}
+   .balance .inner .money{
+    font-size: 2.25rem;
+   }
+}
+/* xl */
+@media (min-width:1280px){
+    aside span,
+    aside h1,
+    aside h2,
+    aside p {
+        display: block;
+    }
+    aside{
+        padding: 1.5rem;
+        width: 255px;
+    }
+    aside .logo{
+        margin-bottom: 2rem;
+     }
+    aside .logo i{
+        width: 3.5rem;
+        height: 3.5rem;
+        margin-bottom: 0;
+        font-size: 1.25rem;
+    }
+    main {
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-areas: 
+        "heading heading heading"
+        "balance balance balance"
+        "recent latest latest"
+        "recent latest latest"
+        "monthly latest latest"
+        "monthly latest latest"
+        "overview compare payment"
+        "overview compare payment"
+        "overview conc payment"
+        "overview conc payment"
+        ;
+    }
+    nav>div{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content:stretch;
+        gap: 0.75rem;
+        padding: 0.75rem 1rem;
+        width: 100%;
+    }
+    aside nav span {
+        color: #4a5565;
+        font-size: 1rem;
+        font-weight: 600;
+    }
+    .home-xl {
+        background-color: #EFF6FF;
+        border: 0.8px solid oklch(0.97 0.014 254.604);
+        border-radius: 0.75rem;
+        
+    }
+    .home-xl span {
+        color: #1447e6;
+    }
+    .quick-actions h2 {
+        font-size: 0.875rem;
+        color: oklch(0.373 0.034 259.733);
+        margin-bottom: 1rem;
+        padding-inline: 0.5rem;
+    }
+   aside .quick-actions{
+    align-items: flex-start;
+    justify-content: center;
+   }
+   .quick {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem;
+   }
+   .quick span {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: rgb(55, 65, 81);
+   }
+   aside nav .icon {
+    width: fit-content;
+    height: fit-content;
+    padding: 0;
+}
+   .quick-icon i {
+    margin-bottom: 0;
+   }
+}
